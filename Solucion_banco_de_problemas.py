@@ -22,38 +22,5 @@ videoteca = [
     ["Proyecto Fin del mundo",2026,8.3,"Aventura Epica"],
     ["Intercambiados",2026,7.3,"Animación"]
 ]
-
 def contar_titulos(matriz, calificacion_minima, año_limite):
 
-    contador = 0
-
-    for titulo in matriz:
-
-        nombre = titulo[0]
-        año = titulo[1]
-        calificacion = titulo[2]
-
-        if calificacion >= calificacion_minima and año >= año_limite:
-            contador += 1
-
-    return contador
-
-
-calificacion_minima = 7.0
-año_limite = 2020
-
-resultado = contar_titulos(
-    videoteca,
-    calificacion_minima,
-    año_limite
-)
-
-print("===================================")
-print(" VIDEOTECA DIGITAL ")
-print("===================================")
-
-print("Calificación mínima:", calificacion_minima)
-print("Año límite:", año_limite)
-
-print("-----------------------------------")
-print("Cantidad de títulos encontrados:", resultado)
