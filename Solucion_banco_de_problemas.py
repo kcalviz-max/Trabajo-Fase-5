@@ -53,5 +53,5 @@ print("===================================")
 print("Calificación mínima:", calificacion_minima)
 print("Año límite:", año_limite)
 
-print("-----------------------------------")
+print("------------------------------------")
 print("Cantidad de títulos encontrados:", resultado)
