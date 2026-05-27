@@ -36,3 +36,12 @@ contador = 0
             contador += 1
 
     return contador
+
+calificacion_minima = 7.0
+año_limite = 2020
+
+resultado = contar_titulos(
+    videoteca,
+    calificacion_minima,
+    año_limite
+)
