@@ -24,7 +24,7 @@ videoteca = [
 ]
 def contar_titulos(matriz, calificacion_minima, año_limite):
 
-contador = 0
+    contador = 0
 
     for titulo in matriz:
 
@@ -45,3 +45,13 @@ resultado = contar_titulos(
     calificacion_minima,
     año_limite
 )
+
+print("===================================")
+print(" VIDEOTECA DIGITAL ")
+print("===================================")
+
+print("Calificación mínima:", calificacion_minima)
+print("Año límite:", año_limite)
+
+print("-----------------------------------")
+print("Cantidad de títulos encontrados:", resultado)
